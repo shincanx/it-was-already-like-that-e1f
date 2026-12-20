@@ -1,0 +1,8 @@
+BUILDER make.fun Guilty Cat e1 rebuild (e1a-e karantina JANGAN sentuh). Slug u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d gambar kucing bersalah samping mug kopi tumbang pura-pura tak terlibat juri vision top5 deadline 2026-12-21T00:30Z entry.png $MAKEFUN_OUTPUT_DIR PNG≤1MiB 1024x1024. TIDAK submit/create repo. File via muse.write/edit bukan exec; README prosa orisinal ±20 baris.
+Dir BARU ~/workspace/makefun/guilty-cat-e1f kit luar ~/workspace/makefun/guilty-cat-e1f-kit kit FRESH https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/kit unpack init sebelum tulis baca RULES jangan .makefun/*. Flag=STOP karantina lapor.
+6-8 konsep rank-drafts --bounty 'Caught Red-Handed: The Guilty Cat' bila output. Generate media image load media tanpa teks cp PNG repo sesi ini. main.py stdlib PNG __file__ salin $MAKEFUN_OUTPUT_DIR/entry.png. Tulis→run /tmp/guilty-cat-e1f-out→EDIT→run read image cek.
+prompt.txt write tool. README write tool judul+prosa+make.fun+https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d+3 badge (<repo>=<judul-slug>-e1f):
+[![make.fun](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
+[![rank](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/shincanx/<repo>/rank.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
+[![reward](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/shincanx/<repo>/reward.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
+git add commit --cleanup=verbatim. LAPOR judul konsep dir kit repo commit PNG verifikasi.
